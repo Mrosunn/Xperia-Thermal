@@ -1,0 +1,13 @@
+{
+  "local": [
+    {
+      "level": 6,
+      "method": 8,
+      "name": "thermal-engine.conf",
+      "payload": "1c4783e17c14095bdf828194eb8cc6d97f2136eb64065ea40f004da3fc4f5be6",
+      "sha256": "9f50798796df8adbbebc69a755803abcb2a042937bf8d0ac101ba8d343126faf"
+    }
+  ],
+  "name": "Xperia-1III-Thermal-5.10.0-Cpu82-88-90-95.zip",
+  "sha256": "a7fbe1f7266c887da206ce8f34e0e824f1fa6e835be595abb1a88fc17a440a8f"
+}
